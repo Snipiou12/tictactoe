@@ -1,14 +1,14 @@
 # ❌ Tic-Tac-Toe (Morpion) ⭕
 
-Un jeu de Tic-Tac-Toe classique, léger et moderne développé en **HTML5**, **CSS3** et **JavaScript**.
+Un jeu de Tic-Tac-Toe classique développé en **HTML5**, **CSS3** et **JavaScript**.
 
 ---
 
 ## 🚀 Comment lancer le jeu
 
-### 🌐 Option 1 : Jouer directement en ligne (Recommandé)
+### 🌐 Option 1 : Jouer directement en ligne
 Pas besoin d'installation, cliquez simplement sur le lien ci-dessous pour lancer la démo :
-👉 **[Accéder à la démo en direct](https://snipiou12.github.io/tictactoe/)** *(Pensez à remplacer par votre lien)*
+👉 **[Accéder à la démo en direct](https://snipiou12.github.io/tictactoe/)**
 
 ### 📁 Option 2 : Exporter et lancer en local
 1. **Téléchargez** ou **clonez** ce projet sur votre ordinateur.
