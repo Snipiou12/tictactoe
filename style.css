@@ -1,0 +1,154 @@
+/* ==========================================
+   Approche Mobile first
+   ========================================== */
+
+   * {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    text-align: center;
+}
+header {
+    margin: 10px 0 0 0;
+}
+h1 {
+    color: #6366f1;
+    font-size: 22px; /* taille pensée pour mobile */
+}
+h2 {
+    color: #64748b;
+    font-size: 17px;
+}
+h3 {
+    color: #94a3b8;
+    font-weight: bold;
+    font-size: 16px;
+}
+/* Boutons choix X/O */
+header button {
+    width: 45px;
+    height: 35px;
+    border: none;
+    border-radius: 10px;
+    background-color: #e0e7ff;
+    color: #334155;
+    font-size: 16px;
+    cursor: pointer;
+}
+header button:hover {
+    background-color: #c7d2fe;
+}
+/* Tableau */
+table {
+    margin: 20px auto;
+    border-spacing: 6px;
+}
+td {
+    width: 80px;
+    height: 80px;
+    background-color: #e0e7ff;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #0002;
+}
+td button {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent;
+    font-size: 36px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* Résultat */
+#resultat {
+    min-height: 1.5em; /* réserve toujours la place d'une ligne de texte, même si vide */
+    font-size: 16px;
+    color: #10b981;
+}
+/* Rejouer */
+#rejouer, #reset {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background-color: #6366f1;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px; /* évite que les boutons soient collés s'ils passent à la ligne */
+}
+#rejouer:hover, #reset:hover {
+    background-color: #4f46e5;
+}
+/*
+à partir de 600px de large
+*/
+@media (min-width: 600px) {
+    h1 {
+        font-size: 26px;
+    }
+    h2 {
+        font-size: 18px;
+    }
+    h3 {
+        font-size: 17px;
+    }
+    header button {
+        width: 50px;
+        height: 40px;
+        font-size: 20px;
+    }
+    table {
+        margin: 30px auto;
+        border-spacing: 8px;
+    }
+    td {
+        width: 90px;
+        height: 90px;
+    }
+    td button {
+        font-size: 44px;
+    }
+    #resultat {
+        font-size: 17px;
+    }
+    #rejouer, #reset {
+        padding: 11px 25px;
+        font-size: 17px;
+    }
+}
+/*
+à partir de 900px de large
+*/
+@media (min-width: 900px) {
+    h1 {
+        font-size: 30px;
+    }
+    h2 {
+        font-size: 19px;
+    }
+    h3 {
+        font-size: 18px;
+    }
+    table {
+        margin: 40px auto;
+        border-spacing: 10px;
+    }
+    td {
+        width: 100px;
+        height: 100px;
+    }
+    td button {
+        font-size: 50px;
+    }
+    #resultat {
+        font-size: 18px;
+    }
+    #rejouer, #reset {
+        padding: 12px 30px;
+        font-size: 18px;
+    }
+}
